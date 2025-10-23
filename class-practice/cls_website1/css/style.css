@@ -1,0 +1,71 @@
+.div-one
+{
+    height: 200px;
+    width: 20%;
+    background-color: brown;
+    float: left;
+}
+
+.div-two
+{
+    height: 200px;
+    width: 80%;
+    background-color: green;
+    float: left;
+}
+
+.div-three
+{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(220, 141, 38);
+    float: left;
+}
+
+.div-four
+{
+height: 600px;
+width: 20%;
+background-color: brown;
+float: left;
+}
+
+.div-five
+{
+    height: 600px;
+    width: 80%;
+    background-color: green;
+    float: left;
+}
+
+.div-six
+{
+    height: 250px;
+    width: 33.33%;
+    background-color: rgb(134, 84, 84);
+    float: left;
+}
+
+.div-seven
+{
+    height: 250px;
+    width: 33.33%;
+    background-color: rgb(134, 84, 84);
+    float: left;
+}
+
+.div-eight
+{
+    height: 250px;
+    width: 33.33%;
+    background-color: rgb(134, 84, 84);
+    float: left;
+}
+
+.div-nine
+{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(220, 141, 38);
+    float: left;
+}

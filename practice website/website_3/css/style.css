@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.padding-25{padding: 25px;}
+.border-1{
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+.col-1{width: 8.33%;}
+.col-2{width: 16.66%;}
+.col-3{width: 25%;}
+.col-4{width: 33.33%;}
+.col-5{width: 41.33%;}
+.col-6{width: 50%;}
+.col-7{width: 58.33%;}
+.col-8{width: 66.66%;}
+.col-9{width: 75%;}
+.col-10{width: 83.33%;}
+.col-11{width: 91.66%;}
+.col-12{width: 100%;}
+
+[class*='col-']
+{
+    float: left;
+    border: 1px solid lightgray;
+}
+
+.h-200{height: 200px;}
+.h-300{height: 300px;}
+.h-600{height: 600px;}
+.h-250{height: 250px;}
+.h-50{height: 50px;}
+.h-150{height: 150px;}
+.h-auto{height: auto;}
+.h-inline-30{height: 30px;}
+
+.row::after
+{
+    content:'';
+    clear: both;
+    display: block
+}
+
+.container
+{
+    width: 90%;
+    height: auto;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: red;
+    float: left;
+    width: 100%;
+    height: 50px;
+}
+
+nav div div ul{
+    list-style-type: none;
+}
+nav div div ul li{
+    float: left;
+    width: 130px;
+    background-color: rgb(255, 255, 255);
+    margin-right: 3px;
+    cursor: pointer;
+}
+nav div div ul li a{
+    text-decoration: none;
+    color: rgb(2, 2, 2);
+    border: 1px solid white;
+    display: block;
+    padding-top: 15px;
+    height: 50px;
+    text-transform: uppercase;
+
+}
+
+
